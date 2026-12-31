@@ -1,5 +1,6 @@
 import streamlit as st
-
+import time
+import matplotlib.pyplot as plt
 # st.title("Details")
 
 # fn=st.text_input("Enter your name:")
@@ -89,21 +90,109 @@ import streamlit as st
 
 
 
-m1=st.number_input("Enter marks 1:")
-m2=st.number_input("Enter marks 2:")
-m3=st.number_input("Enter marks 3:")
-m4=st.number_input("Enter marks 4:")
-m5=st.number_input("Enter marks 5:")
+# m1=st.number_input("Enter marks 1:")
+# m2=st.number_input("Enter marks 2:")
+# m3=st.number_input("Enter marks 3:")
+# m4=st.number_input("Enter marks 4:")
+# m5=st.number_input("Enter marks 5:")
 
-if st.button("Calculate"):
-    total=m1+m2+m3+m4+m5
-    st.write("Total Marks",total)
-    avg=total/5
-    st.write("Avg Marks",avg)
+# if st.button("Calculate"):
+#     total=m1+m2+m3+m4+m5
+#     st.write("Total Marks",total)
+#     avg=total/5
+#     st.write("Avg Marks",avg)
 
-    if(avg>80):
-        st.write("First")
-    if(avg>60 and avg<80):
-        st.write("Second")
-    if(avg<60):
-        st.write("Fail")
+#     if(avg>80):
+#         st.write("First")
+#     if(avg>60 and avg<80):
+#         st.write("Second")
+#     if(avg<60):
+#         st.write("Fail")
+
+
+
+
+
+# if st.button("frrr"):
+#     st.snow()
+
+
+
+
+
+
+
+
+# c1,c2,c3=st.columns(3)
+
+# with c1:
+#     st.header("PYTHON")
+#     n=st.text_input("Enter Title python:")
+#     m=st.text_input("Enter marks python")
+#     if st.button("submit1"):
+#         with st.expander("show"):
+#             st.write("Title:",n)
+#             st.write("Marks:",m)
+
+# with c2:
+#     st.header("FSD")
+#     n=st.text_input("Enter Title fsd:")
+#     m=st.text_input("Enter marks fsd")
+#     if st.button("submit2"):
+#         with st.expander("show"):
+#             st.write("Title:",n)
+#             st.write("Marks:",m)
+
+# with c3:
+#     st.header("DE")
+#     n=st.text_input("Enter Title de:")
+#     m=st.text_input("Enter marks de")
+#     if st.button("submit3"):
+#         with st.expander("show"):
+#             st.write("Title:",n)
+#             st.write("Marks:",m)
+
+
+
+
+
+
+
+
+
+
+# m=70
+# p=st.progress(0)
+# for i in range(m):
+#     time.sleep(0.1)
+#     p.progress(i+1)
+
+
+
+
+
+
+# if st.button("click karo"):
+#     with st.spinner("wait..."):
+#         time.sleep(5)
+
+
+
+
+
+
+
+
+
+# x=["A","B","C","D"]
+# y=[10,20,30,40]
+# plt.plot(x,y)
+# st.pyplot(plt)
+
+
+
+
+
+
+# y=[10,20,30,40]
+# st.line_chart(y)
